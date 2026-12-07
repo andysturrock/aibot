@@ -5,7 +5,7 @@ dependencies = [
     "shared",
     "mcp[fastapi]>=2.3.0",
     "fastapi>=0.165.0",
-    "uvicorn>=0.54.0",
+    "uvicorn>=0.55.0",
     "google-cloud-bigquery>=3.47.0",
     "google-genai>=3.7.0",
     "python-dotenv>=1.2.4",
