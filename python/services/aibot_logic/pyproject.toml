@@ -3,7 +3,7 @@ name = "aibot-logic"
 version = "0.1.0"
 dependencies = [
     "shared",
-    "google-adk>=2.16.1",
+    "google-adk>=2.17.1",
     "fastapi>=0.168.3",
     "uvicorn>=0.56.0",
     "google-cloud-pubsub>=2.44.1",
