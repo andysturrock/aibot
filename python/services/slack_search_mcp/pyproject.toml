@@ -3,7 +3,7 @@ name = "slack-search-mcp"
 version = "0.1.0"
 dependencies = [
     "shared",
-    "mcp[fastapi]>=2.3.0",
+    "mcp[fastapi]>=2.4.1",
     "fastapi>=0.168.5",
     "uvicorn>=0.58.0",
     "google-cloud-bigquery>=3.47.2",
